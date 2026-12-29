@@ -16,6 +16,6 @@ I like finding out what happens between a line of code and the hardware that run
 
 My team won first place at the 14th Undergraduate Engineering Mathematics Research Forum.
 
-I completed GCI World April 2026, a data science course organized by the Matsuo-Iwasawa Laboratory at The University of Tokyo, and passed the final assessment in August 2026.
+I passed the final assessment for GCI World April 2026, a data science course from the Matsuo-Iwasawa Laboratory at The University of Tokyo. I received my certificate in August 2026.
 
 I’m looking for internships in digital design, embedded systems or systems software. [Let’s connect on LinkedIn](https://www.linkedin.com/in/ahmed-khattaby-27786a321/).
